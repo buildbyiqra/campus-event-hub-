@@ -1,0 +1,137 @@
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 28px 16px;
+  position: relative;
+  overflow: hidden;
+
+  background: radial-gradient(1200px 600px at 10% 10%, #eef2ff 0%, transparent 60%),
+    radial-gradient(1000px 500px at 90% 30%, #f5f3ff 0%, transparent 60%),
+    linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+}
+
+/* subtle glow blob behind card */
+.bgGlow {
+  position: absolute;
+  width: 720px;
+  height: 720px;
+  top: -220px;
+  right: -260px;
+  background: radial-gradient(circle at 30% 30%, rgba(124, 58, 237, 0.18), transparent 60%),
+    radial-gradient(circle at 70% 70%, rgba(59, 130, 246, 0.18), transparent 60%);
+  filter: blur(12px);
+  pointer-events: none;
+}
+
+.card {
+  width: min(420px, 92vw);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(2, 6, 23, 0.06);
+  border-radius: 14px;
+  padding: 22px 22px 18px;
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.10);
+  backdrop-filter: blur(10px);
+  position: relative;
+}
+
+.iconBadge {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 2px auto 12px;
+
+  color: #4f46e5;
+  background: linear-gradient(90deg, rgba(37, 99, 235, 0.14), rgba(124, 58, 237, 0.14));
+  border: 1px solid rgba(99, 102, 241, 0.22);
+}
+
+.title {
+  margin: 0;
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.subtitle {
+  margin: 6px 0 16px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(15, 23, 42, 0.65);
+}
+
+.formStack {
+  display: grid;
+  gap: 12px;
+}
+
+/* Make MUI button look like the gradient in screenshot */
+.primaryBtn {
+  height: 44px !important;
+  border-radius: 10px !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2px !important;
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 100%) !important;
+}
+
+.primaryBtn:hover {
+  filter: brightness(0.98);
+}
+
+.footerText {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(15, 23, 42, 0.65);
+}
+
+.footerText a {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footerText a:hover {
+  text-decoration: underline;
+}
+
+/* Demo box for login */
+.demoBox {
+  border: 1px dashed rgba(2, 6, 23, 0.15);
+  background: rgba(248, 250, 252, 0.7);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: rgba(15, 23, 42, 0.72);
+}
+
+.demoTitle {
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: rgba(15, 23, 42, 0.8);
+}
+
+.demoLine {
+  line-height: 1.45;
+}
+
+.demoLine span {
+  font-weight: 700;
+  color: rgba(15, 23, 42, 0.85);
+}
+
+/* Responsive tweaks */
+@media (max-width: 420px) {
+  .card {
+    padding: 18px 16px 16px;
+    border-radius: 12px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}
